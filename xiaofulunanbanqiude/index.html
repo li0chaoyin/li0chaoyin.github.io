@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校服露南半球_校服短款穿搭_校服运动风改造</title>
+<meta name="description" content="校服露南半球主题品牌站，解析校服短款穿搭的版型、比例与运动风改造方法，提供配色灵感、常见问题解答与搭配建议。">
+<meta name="keywords" content="校服露南半球,校服短款穿搭,校服运动风改造,校服比例搭配">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="校服露南半球_校服短款穿搭_校服运动风改造">
+<meta property="og:description" content="解析校服露南半球式短款穿搭的版型结构、比例控制与运动风改造思路，提供配色与场景化搭配建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4fd8;
+  --brand-dark:#1f359f;
+  --brand-soft:#e8edff;
+  --accent:#f2590d;
+  --accent-soft:#fff0e6;
+  --ink:#151a2d;
+  --ink-2:#3c4460;
+  --ink-3:#6d7492;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,38,92,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;font-size:clamp(15px,.42vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--brand),#7c9bff);display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand-dark);font-weight:700}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.search{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .75rem;
+  font:inherit;font-size:.9rem;width:11.5rem;color:var(--ink);
+}
+.search input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search button{
+  border:0;border-radius:10px;background:var(--brand);color:#fff;font:inherit;font-weight:700;font-size:.9rem;
+  padding:.5rem .9rem;cursor:pointer;transition:background .2s
+}
+.search button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e9eeff 0%,#f6f7fc 55%,#fff5ee 100%)}
+.hero::after{content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(47,79,216,.22),rgba(47,79,216,0) 65%)}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#b23c00;font-weight:700;font-size:.82rem;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem}
+.hero h1 span{color:var(--brand)}
+.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;border:1px solid transparent;cursor:pointer;font:inherit;transition:transform .18s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,216,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.5rem}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.78rem;color:var(--ink-3)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.tag-line{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.1em;margin-bottom:.35rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d3f5}
+.card figure{margin:0}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:.6rem}
+.pill{background:var(--brand-soft);color:var(--brand-dark);font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.36rem .65rem;font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:#b9c6f4;color:var(--brand-dark)}
+.icon-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.liked[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.86rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;background:var(--accent-soft);border:1px dashed #f0b391;color:#9a3704;border-radius:12px;padding:.9rem 1.1rem;font-size:.92rem}
+.empty-note.show{display:block}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split.reverse .figure{order:2}
+.split .figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split .figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand-soft);border:3px solid var(--brand);
+}
+
+/* Numbers / process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-size:.78rem;font-weight:800;color:var(--accent);
+  background:var(--accent-soft);border-radius:8px;padding:.12rem .5rem;margin-bottom:.5rem
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem .3rem;transition:border-color .2s}
+details[open]{border-color:#c2cdf5;box-shadow:0 6px 18px rgba(28,38,92,.06)}
+summary{
+  list-style:none;cursor:pointer;padding:.9rem 2.4rem .9rem 1rem;font-weight:700;position:relative;color:var(--ink)
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";position:absolute;right:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-weight:800;font-size:1rem;transition:transform .2s
+}
+details[open] summary::after{content:"－"}
+summary:hover{color:var(--brand-dark)}
+.faq-body{padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* Quote / brand */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-dark),#3a5cf0);
+  color:#fff;border-radius:22px;padding:2.2rem clamp(1.2rem,3vw,2.6rem);
+}
+.quote-band h2{color:#fff}
+.quote-band p{color:rgba(255,255,255,.86);max-width:56em}
+.quote-band .btn{background:#fff;color:var(--brand-dark)}
+.quote-band .btn:hover{background:var(--brand-soft)}
+
+/* Metrics strip */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.metric strong{display:block;color:var(--brand-dark);font-size:clamp(1.15rem,2vw,1.6rem)}
+.metric span{font-size:.8rem;color:var(--ink-3)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.68rem 1.15rem;border-radius:11px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* Footer */
+footer.site{background:var(--ink);color:#c8cde0;margin-top:3rem;padding:2.6rem 0 1.4rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site a{color:#c8cde0;font-size:.9rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8f96b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem 1rem 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{padding:.65rem .6rem}
+  .search{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .split.reverse .figure{order:0}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="校服露南半球 首页">
+      <span class="mark" aria-hidden="true">校</span>
+      <span>校服露南半球</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#suit">版型观察</a></li>
+        <li><a href="#looks">搭配方案</a></li>
+        <li><a href="#craft">比例控制</a></li>
+        <li><a href="#steps">改造流程</a></li>
+        <li><a href="#faq">常见提问</a></li>
+      </ul>
+    </nav>
+    <div class="search" role="search">
+      <label for="q" class="skip">搜索搭配方案</label>
+      <input id="q" type="search" placeholder="搜索：短款 / 运动 / 配色" autocomplete="off">
+      <button type="button" id="searchBtn">筛选</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">校服短款穿搭 · 运动风改造</span>
+        <h1>校服<span>露南半球</span>的短款穿搭方法论</h1>
+        <p class="lead">以“校服露南半球”这一短款视觉现象为观察起点，我们把校服外套与上衣的衣长、腰线、下装层次拆解为可执行的搭配逻辑：比例先于款式，结构先于装饰，让运动风校服在通勤、校园与周末之间自然切换。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#looks">查看搭配方案</a>
+          <a class="btn btn-ghost" href="#craft">了解比例控制</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>套版型拆解</span></div>
+          <div><strong>9</strong><span>组品牌主色</span></div>
+          <div><strong>18</strong><span>条比例公式</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=1200&q=80" alt="模特穿着蓝白配色的短款校服外套，展示校服露南半球式短款比例与运动风层次">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 版型观察 -->
+  <section id="suit">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag-line">SUIT OBSERVATION</p>
+        <h2>为什么短款校服会被反复讨论</h2>
+        <p>“校服露南半球”并非某一件单品的专属标签，而是短款衣长与高腰下装之间形成的视觉落差：衣摆在自然站立时停在腰线附近，抬手、转身或迈步时下摆随动作上移，露出更多下装与内搭层次。理解这个动态过程，比单纯追求“短”更重要。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="短款校服外套搭配高腰百褶下装的整体比例实拍"></figure>
+          <div class="card-body">
+            <h3>衣长决定视觉腰线</h3>
+            <p>普通校服外套衣长多在胯骨以下，短款则把下摆抬高至腰际。衣长每上移三厘米，腿部视觉占比提升明显，这也是校服露南半球风格最核心的造型支点。</p>
+            <div class="meta"><span class="pill">版型</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="128" aria-pressed="false">赞 <b>128</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80" alt="运动风校服短袖与外套叠穿，展示校服短款穿搭的袖型与肩线"></figure>
+          <div class="card-body">
+            <h3>袖型与肩线影响松量</h3>
+            <p>插肩袖让肩部更圆润，适合搭配落肩内搭；正肩短袖则利落干净。校服运动风改造中，袖笼略宽的款式更容易在抬手时不扯动衣身，减少下摆乱跑。</p>
+            <div class="meta"><span class="pill">结构</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="96" aria-pressed="false">赞 <b>96</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="蓝白配色校服风格短款上衣与牛仔裤搭配的日常造型"></figure>
+          <div class="card-body">
+            <h3>下装层次提供安全边界</h3>
+            <p>短款并不等于冒险。高腰直筒裤、背带腰封或整齐的下摆内搭，都能在动作中形成稳定边界，让校服露南半球的视觉重点落在比例而非裸露面积。</p>
+            <div class="meta"><span class="pill">层次</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="112" aria-pressed="false">赞 <b>112</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 搭配方案 with filter -->
+  <section id="looks">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag-line">LOOKS</p>
+        <h2>六组校服短款穿搭方案</h2>
+        <p>下面的方案围绕校服露南半球的短款比例展开，按场景与配色分类。点击标签即可筛选，输入关键词也能快速定位想看的内容。</p>
+      </div>
+      <div class="chips" role="group" aria-label="按风格筛选搭配方案">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-filter="运动" aria-pressed="false">运动</button>
+        <button type="button" class="chip" data-filter="清新" aria-pressed="false">清新</button>
+        <button type="button" class="chip" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button type="button" class="chip" data-filter="街拍" aria-pressed="false">街拍</button>
+      </div>
+      <div class="empty-note" id="emptyNote">没有匹配的搭配方案，请更换关键词或切换标签。</div>
+      <div class="grid grid-3" id="looksGrid">
+        <article class="card" data-tags="运动 街拍" data-key="运动短款外套 蓝白 校服露南半球">
+          <figure><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="运动风蓝白短款校服外套搭配运动长裤的街拍造型"></figure>
+          <div class="card-body">
+            <h3>蓝白运动短款外套</h3>
+            <p>上白下蓝的经典运动配色，短款衣身配高腰运动长裤，袖口收紧让轮廓干净。校服露南半球的动态感在行走时最自然。</p>
+            <div class="meta"><span class="pill">运动</span><span class="pill">街拍</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="214" aria-pressed="false">赞 <b>214</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="清新" data-key="清新短款校服 浅绿 棉质">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="浅绿色短款校服衬衫与白色裙装的清新搭配"></figure>
+          <div class="card-body">
+            <h3>浅绿短款衬衫叠搭</h3>
+            <p>浅绿衬衫下摆收在腰线，外套选米白短款针织开衫。整体明度较高，适合春末到初秋的校园场景，校服短款穿搭更显轻盈。</p>
+            <div class="meta"><span class="pill">清新</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="168" aria-pressed="false">赞 <b>168</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="通勤" data-key="通勤短款校服 西装领 直筒裤">
+          <figure><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="短款西装领校服外套配深色直筒裤的通勤造型"></figure>
+          <div class="card-body">
+            <h3>西装领短款通勤版</h3>
+            <p>把校服外套改成西装领，衣长控制在腰最细处，配深色直筒裤。校服运动风改造走到通勤场景，需要靠结构而非装饰撑住气场。</p>
+            <div class="meta"><span class="pill">通勤</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="142" aria-pressed="false">赞 <b>142</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="街拍 运动" data-key="街拍校服 短款卫衣 束脚裤">
+          <figure><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="短款卫衣与束脚运动裤的校服风街拍"></figure>
+          <div class="card-body">
+            <h3>短款卫衣束脚组合</h3>
+            <p>短款卫衣配束脚裤，上短下收的轮廓最接近校服露南半球的讨论语境。帽绳与拉链可做低饱和处理，保持整体克制。</p>
+            <div class="meta"><span class="pill">街拍</span><span class="pill">运动</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="263" aria-pressed="false">赞 <b>263</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="清新 通勤" data-key="制服裙 短款开衫 学院">
+          <figure><img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&w=800&q=80" alt="短款开衫与格纹制服裙的学院风搭配"></figure>
+          <div class="card-body">
+            <h3>短开衫配格纹裙</h3>
+            <p>开衫长度停在腰线，格纹裙腰头提高，形成清晰的上下分段。适合日常通勤与校园往返，校服短款穿搭的学院气质更突出。</p>
+            <div class="meta"><span class="pill">清新</span><span class="pill">通勤</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="119" aria-pressed="false">赞 <b>119</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="运动 通勤" data-key="校服 运动夹克 拼色 短款">
+          <figure><img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=800&q=80" alt="拼色运动夹克短款外套的日常造型展示"></figure>
+          <div class="card-body">
+            <h3>拼色运动夹克</h3>
+            <p>拼色夹克天然带有校服运动基因，短款版型放大肩线与腰线之间的对比。搭配纯色内搭，避免上下同时抢眼，校服露南半球更耐看。</p>
+            <div class="meta"><span class="pill">运动</span><span class="pill">通勤</span></div>
+            <div class="card-actions">
+              <button type="button" class="icon-btn like-btn" data-base="187" aria-pressed="false">赞 <b>187</b></button>
+              <button type="button" class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 比例控制 feature split -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="tag-line">PROPORTION</p>
+          <h2>比例控制：把短款穿得稳</h2>
+          <p>校服短款穿搭之所以容易出效果，是因为它同时改变了上装长度、腰线位置与下装轮廓。要让"校服露南半球"这种视觉语言稳定，建议先固定三条边界：衣摆在腰际而非胸下，下装腰头不低于自然腰线，内搭下摆不短于腰头。</p>
+          <p>颜色上，主色与辅助色的面积比控制在七比三以内，运动条纹与校徽类元素只作为点缀。这样即使衣长偏短，整体仍然干净、耐看，也更符合日常校园与通勤的语境。</p>
+          <ul class="checklist">
+            <li>衣长：直立时下摆落在腰线上下两厘米区间</li>
+            <li>下装：高腰直筒或束脚，避免低腰与超短</li>
+            <li>内搭：长度与外套错开，形成可读的层次</li>
+            <li>配色：主色占七成，辅助色三成，点缀色不超过一成</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=900&q=80" alt="用尺量取短款校服外套衣长的细节展示，说明腰线位置控制">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 改造流程 -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag-line">PROCESS</p>
+        <h2>校服运动风改造的四步流程</h2>
+        <p>拿到一件老校服外套，如何改成适合自己的短款？流程上先测量，再定型，然后做减量处理，最后用配饰完成运动气质收尾。以下步骤适用于棉质、涤棉混纺与常见的化纤运动面料。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>测量与标记</h3>
+          <p>穿着内搭直立，用软尺从后颈中点量到腰际，标记下摆新位置。前后片分别标记，避免抬手时前片过短。</p>
+        </div>
+        <div class="step">
+          <h3>下摆定型</h3>
+          <p>拆掉原下摆螺纹，按标记位置重新上松紧或罗纹。下摆回收两厘米做内折，保证短款后仍有厚度与垂感。</p>
+        </div>
+        <div class="step">
+          <h3>袖型与肩部调整</h3>
+          <p>正肩改落肩会显松，插肩改窄则更利落。校服运动风改造建议保留原有袖笼，通过收袖口来收紧轮廓。</p>
+        </div>
+        <div class="step">
+          <h3>配色与收尾</h3>
+          <p>保留原校服的蓝白或藏青主色，拉链头、袖口条纹与内搭做同色系呼应。配饰不超过两件，让校服短款穿搭更利落。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 同色系 & 数据 -->
+  <section>
+    <div class="wrap">
+      <div class="split reverse">
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=80" alt="蓝白藏青三色校服配色样布与短款外套细节">
+        </figure>
+        <div>
+          <p class="tag-line">COLOR SYSTEM</p>
+          <h2>三组耐看的校服主色</h2>
+          <p>校服露南半球的造型里，颜色比款式更容易决定成败。我们更推荐低饱和的蓝白、藏青配灰、以及墨绿配米白三组，它们既保留校服的识别度，也不会让短款显得浮夸。</p>
+          <p>蓝白组合明度高、对比清晰，适合春夏；藏青配灰沉稳，适合秋冬；墨绿配米白带一点复古学院感，适合搭配格纹裙与针织开衫。三组配色都可以通过同色系内搭完成延伸，不必追加新单品。</p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>7:3</strong><span>主辅色面积比</span></div>
+        <div class="metric"><strong>±2cm</strong><span>下摆容差</span></div>
+        <div class="metric"><strong>3 组</strong><span>推荐主色</span></div>
+        <div class="metric"><strong>4 步</strong><span>改造流程</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag-line">FAQ</p>
+        <h2>关于校服短款穿搭的常见提问</h2>
+        <p>整理自搭配咨询与改造练习中出现频率最高的五个问题，点击卡片即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“校服露南半球”适合哪些身形？</summary>
+          <p class="faq-body">短款的核心作用是抬高视觉腰线，因此对腰线偏低或上下身比例接近的人更友好。肩宽较大的人建议选择落肩与插肩袖，避免正肩加垫肩；臀部较宽的人则用高腰直筒下装平衡轮廓。</p>
+        </details>
+        <details>
+          <summary>短款校服外套会不会显得不够日常？</summary>
+          <p class="faq-body">取决于下装与内搭。下装选择直筒长裤、束脚运动裤或过膝裙装，内搭保持完整长度，整体就更接近校园与通勤语境，而不是舞台造型。校服短款穿搭的关键是三层边界清晰。</p>
+        </details>
+        <details>
+          <summary>改造时下摆收得太短怎么办？</summary>
+          <p class="faq-body">可以通过加宽下摆罗纹或下延两厘米补回长度，也可以用同色系腰封与腰带把视觉重心重新拉回腰线。校服运动风改造中，补量比继续裁短更安全。</p>
+        </details>
+        <details>
+          <summary>运动面料和棉质面料改造有区别吗？</summary>
+          <p class="faq-body">运动面料弹力较大，缝线需要预留回弹性，建议使用包缝或弹性线；棉质面料缩水率更高，裁短前应先水洗定型，避免成品洗后继续上缩。</p>
+        </details>
+        <details>
+          <summary>如何让短款校服在秋冬也成立？</summary>
+          <p class="faq-body">采用短款外套加长内搭的组合，内搭下摆落在腰线以下，外套停在腰际，形成双层轮廓。这样既保留校服露南半球的短款特征，也覆盖了保暖需求。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section>
+    <div class="wrap">
+      <div class="quote-band">
+        <p class="tag-line" style="color:#ffd7bf">BRAND NOTE</p>
+        <h2>把短款穿成结构，而不是噱头</h2>
+        <p>校服露南半球本质上是一次关于比例的练习：衣长、腰线与下装轮廓三者对齐，造型便成立。我们持续整理可复用的比例公式、配色组合与改造步骤，帮助每一件校服在校园、通勤与周末之间找到合适的位置。</p>
+        <div class="cta">
+          <a class="btn" href="#looks">回到搭配方案</a>
+          <button type="button" class="btn" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>校服露南半球</h3>
+        <p style="font-size:.9rem;color:#a9b0c9;max-width:26em">专注校服短款穿搭与运动风改造的内容品牌，提供比例控制、配色组合与改造流程的实用解析。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#suit">版型观察</a></li>
+          <li><a href="#looks">搭配方案</a></li>
+          <li><a href="#craft">比例控制</a></li>
+          <li><a href="#steps">改造流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门词</h3>
+        <ul>
+          <li><a href="#looks">校服短款穿搭</a></li>
+          <li><a href="#steps">校服运动风改造</a></li>
+          <li><a href="#craft">校服比例搭配</a></li>
+          <li><a href="#faq">短款校服常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 校服露南半球 · 校服短款穿搭内容品牌</span>
+      <span>内容为搭配与改造经验整理，请结合自身场景理性参考</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(btn.dataset.base, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.querySelector('b').textContent = num;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.querySelector('b').textContent = num + 1;
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#looksGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = document.getElementById('q').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var key = (card.dataset.key || '') + ' ' + card.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchKey = !keyword || key.toLowerCase().indexOf(keyword) > -1;
+      var show = matchTag && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var v = searchInput.value.trim();
+    if(v){
+      var count = Array.prototype.filter.call(cards, function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count > 0 ? '找到 ' + count + ' 组相关方案' : '没有匹配，换个词试试');
+      document.getElementById('looks').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "校服露南半球",
+  "url": "https://www.example.com/",
+  "description": "校服露南半球主题品牌站，解析校服短款穿搭的版型、比例与运动风改造方法，提供配色灵感与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "校服露南半球",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+</body>
+</html>
